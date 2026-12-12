@@ -10,7 +10,7 @@
 ![discord.py](https://img.shields.io/badge/discord.py-5865F2?style=flat-square&logo=discord&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-30363D?style=flat-square&logo=json&logoColor=white)
 
-[使用範例](#使用範例) · [指令一覽](#指令一覽) · [運作方式](#運作方式) · [資料與隱私](PRIVACY.md)
+[使用範例](#使用範例) · [指令一覽](#指令一覽) · [運作方式](#運作方式) · [資料與隱私](docs/PRIVACY.md)
 
 </div>
 
@@ -54,5 +54,11 @@ Piyan 是用 Python 和 discord.py 開發的 Discord 機器人。成員可以在
 - **資料管理**　[Piyan.py](Piyan.py) 依伺服器 ID 讀寫 JSON 字典，每筆回覆都附有建立者名稱與 ID，供查詢與刪除時核對。
 - **執行環境**　啟動時從環境變數 `DISCORD_BOT_TOKEN` 讀取憑證。部分功能另需本機的成員名單與回覆設定檔。
 
+### 環境設定
+
+1. 在 Python 虛擬環境執行 `python -m pip install -r requirements.txt`。
+2. 參照 [.env.example](.env.example)，在執行環境設定 `DISCORD_BOT_TOKEN`。程式使用 `os.getenv`，不會自動載入 `.env`。
+3. 確認 `Data/` 下的名單與回覆設定已備妥，再執行 `python main.py`。
+
 > [!IMPORTANT]
-> Piyan 會在判斷是否回覆前記錄訊息，也會下載傳給機器人的私訊圖片。部署前請閱讀[資料與隱私說明](PRIVACY.md)，並向成員說明紀錄範圍。
+> Piyan 會在判斷是否回覆前記錄訊息，也會下載傳給機器人的私訊圖片。部署前請閱讀[資料與隱私說明](docs/PRIVACY.md)，並向成員說明紀錄範圍。

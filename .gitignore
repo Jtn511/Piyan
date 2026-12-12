@@ -131,3 +131,17 @@ dmypy.json
 
 Chat/
 Data/VIP
+
+# Piyan local settings and runtime data
+.env.*
+!.env.example
+/Data/guild_data/
+/Data/member_list/
+
+# Common DM image attachments saved in the working directory
+/*.[pP][nN][gG]
+/*.[jJ][pP][gG]
+/*.[jJ][pP][eE][gG]
+/*.[gG][iI][fF]
+/*.[wW][eE][bB][pP]
+/*.[aA][vV][iI][fF]
