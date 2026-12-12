@@ -1,10 +1,10 @@
-這是我的屁演
+
 
 <div align="center">
 
 # 👾 Piyan
 
-**讓每個 Discord 伺服器都有自己的暗號。**
+**這是我的屁演**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![discord.py](https://img.shields.io/badge/discord.py-5865F2?style=flat-square&logo=discord&logoColor=white)
